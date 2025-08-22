@@ -4,7 +4,7 @@
    <meta charset="UTF-8">
    <meta name="viewport" content="width=device-width, initial-scale=1.0">
    <title>TechStore - Toko Elektronik Online Terpercaya</title>
-   <link rel="stylesheet" href="style.sss">
+   <link rel="stylesheet" href="style.css">
 </head>
 <body>
    <header class="header">
@@ -21,9 +21,9 @@
        <div class="container">
            <ul>
                <li><a href="#home">Home</a></li>
-               <li><a href="#produk">Produk</a></li>
-               <li><a href="#tentang">Tentang Kami</a></li>
-               <li><a href="#kontak">Kontak</a></li>
+               <li><a href="produk.html">Produk</a></li>
+               <li><a href="tentang-kami.html">Tentang Kami</a></li>
+               <li><a href="contact.html">Kontak</a></li>
                <li><a href="#promo" class="promo">🔥 Promo Spesial</a></li>
            </ul>
        </div>
@@ -68,6 +68,7 @@
                            <p>Headphone wireless dengan teknologi noise cancelling dan kualitas audio Hi-Fi untuk pengalaman mendengar optimal.</p>
                            <div class="price">Rp 2.250.000</div>
                            <button class="btn btn-success">Beli Sekarang</button>
+                           <h6>ehek 😋</h6>
                        </article>
                    </div>
                </section>
@@ -170,7 +171,6 @@
            const parallax = document.querySelector('.hero');
            if (parallax) {
                const speed = scrolled * 0.5;
-               parallax.style.transform = `translateY(${speed}px)`;
            }
        });
    </script>
